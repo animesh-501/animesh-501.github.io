@@ -30,7 +30,7 @@ const FOCUS = {
     stats: [
       { text: '6+', label: 'Years of Experience' },
       { text: '32%', label: 'Less Stock, Same Service' },
-      { text: '$24M+', label: 'Price Variance Found' },
+      { text: '$35M+', label: 'Price Variance Found' },
     ],
     contactLine: 'Open to Supply Chain, Demand Planning, Procurement and Operations Analyst roles.',
   },
@@ -81,9 +81,9 @@ const PROJECTS = {
   procurement: {
     title: 'Procurement Spend &amp; Supplier Scorecard',
     badge: 'Procurement',
-    desc: '$1.63B of purchases benchmarked line by line against each item\'s median price: $24–35M paid above it. A third of that sits with 5 vendors holding 8% of spend. The two largest suppliers price at the median but deliver only 86–87% on time, so the fix there is delivery performance.',
+    desc: '$1.63B of purchases benchmarked line by line against each item\'s median price and landed cost: $35–38M paid above it. About a third of that sits with 5 vendors holding 8% of spend. The two largest suppliers price at the median but deliver only 86–87% on time, so the fix there is delivery performance.',
     metrics: [
-      ['$24–35M', 'Above-benchmark spend'],
+      ['$35–38M', 'Above-benchmark spend'],
       ['24', 'Suppliers scored'],
       ['73%', 'Spend in top 5 vendors'],
     ],
